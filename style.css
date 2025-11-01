@@ -1,0 +1,20 @@
+:root{
+    --bg: #4f6f9;
+    --card:#fffff;
+    --primary: #0077cc;
+    --accent: #ff4d4d;
+    --text: #1f2937;
+    --containe: 1100px;
+
+}
+
+.site header{
+    position:sticky;
+    top:0;
+    z-index: 60;
+    background: rgba(red, green, blue, alpha);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(red, green, blue, alpha);
+}
+
+.header
